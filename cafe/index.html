@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>온새 커피(가상) | 원페이지 랜딩 데모</title>
+  <meta name="description" content="가상의 동네 카페를 소개하는 반응형 원페이지 랜딩페이지 데모입니다. 실제 매장이 아닙니다.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../assets/demo-common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<div class="demo-ribbon" role="note"><strong>DEMO · 샘플</strong> 가상 카페 랜딩페이지 데모입니다. 실제 매장·메뉴·가격이 아닙니다.<a href="../">데모 목록</a></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#main" aria-label="온새 커피 처음으로">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#6b3e26"/><path d="M8 12h10v4a5 5 0 0 1-10 0z" fill="#f6e7d4"/><path d="M18 13h2a2 2 0 0 1 0 4h-2" stroke="#f6e7d4" stroke-width="1.6" fill="none"/></svg>
+      온새 커피<span class="tag">가상</span>
+    </a>
+    <button class="menu-btn" type="button" data-nav-toggle aria-expanded="false" aria-controls="gnb">메뉴</button>
+    <nav id="gnb" data-nav aria-label="주 메뉴">
+      <a href="#menu">메뉴</a><a href="#space">공간</a><a href="#hours">영업 안내</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">동네 로스터리 카페 · 샘플</p>
+        <h1>아침을 여는<br>한 잔의 온기</h1>
+        <p class="lead">매일 아침 소량으로 볶은 원두와 직접 구운 구움과자를 준비하는 가상의 동네 카페입니다.</p>
+        <div class="cta"><a class="btn" href="#menu">대표 메뉴 보기</a><a class="btn ghost" href="#hours">영업 시간</a></div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 320 300">
+          <defs><linearGradient id="g1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#e9c9a3"/><stop offset="1" stop-color="#c98b5b"/></linearGradient></defs>
+          <circle cx="160" cy="150" r="140" fill="url(#g1)"/>
+          <ellipse cx="160" cy="220" rx="95" ry="18" fill="#00000022"/>
+          <path d="M85 120h150v55a75 75 0 0 1-150 0z" fill="#fffaf3"/>
+          <path d="M235 132h18a24 24 0 0 1 0 48h-22" stroke="#fffaf3" stroke-width="12" fill="none"/>
+          <ellipse cx="160" cy="122" rx="75" ry="12" fill="#6b3e26"/>
+          <path d="M140 95c-8-14 8-22 0-36M170 95c-8-14 8-22 0-36" stroke="#fffaf3" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <div class="wrap">
+      <h2 class="reveal">대표 메뉴</h2>
+      <p class="sub reveal">메뉴와 가격은 화면 구성을 보여 드리기 위한 예시입니다.</p>
+      <ul class="cards">
+        <li class="card reveal"><span class="dot" style="--c:#6b3e26"></span><h3>온새 블렌드</h3><p>고소한 견과류 향의 기본 에스프레소 블렌드</p><b>4,500원</b></li>
+        <li class="card reveal"><span class="dot" style="--c:#d98c3c"></span><h3>흑당 라떼</h3><p>흑당 시럽과 우유를 층으로 담은 시그니처 라떼</p><b>5,800원</b></li>
+        <li class="card reveal"><span class="dot" style="--c:#7aa36b"></span><h3>제철 과일 에이드</h3><p>계절마다 바뀌는 과일청으로 만든 에이드</p><b>6,000원</b></li>
+        <li class="card reveal"><span class="dot" style="--c:#c9a227"></span><h3>버터 휘낭시에</h3><p>매일 오전에 굽는 구움과자 3종</p><b>3,200원</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="space" class="section alt">
+    <div class="wrap split">
+      <div class="reveal">
+        <h2>머물기 좋은 공간</h2>
+        <ul class="checks">
+          <li>창가 자리 8석, 큰 테이블 2개</li>
+          <li>노트북 작업용 콘센트 좌석</li>
+          <li>반려동물 동반 테라스(예시)</li>
+        </ul>
+      </div>
+      <div class="tiles reveal" aria-hidden="true">
+        <div class="tile t1"></div><div class="tile t2"></div><div class="tile t3"></div><div class="tile t4"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours" class="section">
+    <div class="wrap">
+      <h2 class="reveal">영업 안내</h2>
+      <div class="hours reveal">
+        <dl>
+          <div><dt>평일</dt><dd>08:00 – 20:00</dd></div>
+          <div><dt>주말</dt><dd>10:00 – 19:00</dd></div>
+          <div><dt>휴무</dt><dd>매주 월요일</dd></div>
+        </dl>
+        <div class="map" role="img" aria-label="지도 자리 표시 이미지. 실제 위치가 아닙니다.">
+          <span>지도 영역(샘플)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="demo-foot">
+  이 페이지는 반응형 원페이지 랜딩 구성을 보여 주는 <strong>데모</strong>입니다. 상호·메뉴·가격·영업 정보는 모두 가상입니다.
+</footer>
+<script src="../assets/demo-common.js"></script>
+</body>
+</html>

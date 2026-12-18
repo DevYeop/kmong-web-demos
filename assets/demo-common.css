@@ -1,0 +1,36 @@
+/* 데모 공통: 상단 데모 띠, 리셋, 접근성 */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+img, svg { max-width: 100%; display: block; }
+a { color: inherit; }
+.skip {
+  position: absolute; left: -9999px; top: 0;
+  background: #111; color: #fff; padding: 8px 12px; z-index: 100;
+}
+.skip:focus { left: 8px; top: 8px; }
+.demo-ribbon {
+  position: relative; z-index: 50;
+  background: #111; color: #fff; text-align: center;
+  font-size: 13px; letter-spacing: .02em; padding: 6px 16px;
+}
+.demo-ribbon strong { color: #ffd84d; }
+.demo-ribbon a { color: #ffd84d; margin-left: 8px; }
+.demo-foot {
+  text-align: center; font-size: 13px; padding: 18px 16px 28px; opacity: .75;
+}
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.on { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+:focus-visible { outline: 3px solid #ffb703; outline-offset: 2px; }

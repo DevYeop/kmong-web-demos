@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>무브 스튜디오(가상) | 예약 안내 랜딩 데모</title>
+  <meta name="description" content="가상의 운동 스튜디오 수업과 체험 예약을 안내하는 반응형 랜딩페이지 데모입니다. 실제 스튜디오가 아닙니다.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../assets/demo-common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<div class="demo-ribbon" role="note"><strong>DEMO · 샘플</strong> 가상 운동 스튜디오 예약 안내 데모입니다. 수업·시간표·가격은 실제가 아닙니다.<a href="../">데모 목록</a></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#main" aria-label="무브 스튜디오 처음으로">MOVE<span>스튜디오</span><em class="tag">가상</em></a>
+    <button class="menu-btn" type="button" data-nav-toggle aria-expanded="false" aria-controls="gnb">메뉴</button>
+    <nav id="gnb" data-nav aria-label="주 메뉴">
+      <a href="#classes">수업</a><a href="#schedule">시간표</a><a href="#trial">체험 예약</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">소그룹 필라테스 · 스트레칭 · 샘플</p>
+      <h1 class="reveal">몸이 가벼워지는<br>저녁 50분</h1>
+      <p class="lead reveal">퇴근 후 들르기 좋은 소그룹 수업을 안내하는 가상 스튜디오 랜딩페이지입니다.</p>
+      <div class="cta reveal"><a class="btn" href="#trial">체험 수업 신청(데모)</a><a class="btn line" href="#schedule">시간표 보기</a></div>
+      <ul class="stats reveal" aria-label="수업 정보 예시">
+        <li><b>6명</b><span>수업당 정원(예시)</span></li>
+        <li><b>50분</b><span>수업 시간(예시)</span></li>
+        <li><b>3종</b><span>수업 종류(예시)</span></li>
+      </ul>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 340 340">
+          <circle cx="170" cy="170" r="150" fill="#ffe3d5"/>
+          <rect x="40" y="250" width="260" height="16" rx="8" fill="#e8590c" opacity=".85"/>
+          <circle cx="118" cy="120" r="22" fill="#241b2f"/>
+          <path d="M120 145 L170 205 L250 205" stroke="#241b2f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M138 165 L215 125" stroke="#241b2f" stroke-width="16" stroke-linecap="round" fill="none"/>
+          <path d="M170 205 L140 248" stroke="#241b2f" stroke-width="18" stroke-linecap="round" fill="none"/>
+          <circle cx="262" cy="92" r="14" fill="#ffb48a"/>
+          <circle cx="76" cy="210" r="9" fill="#ffd8a8"/>
+        </svg>
+        <div class="today"><b>오늘의 수업</b><span>19:00 기구 필라테스 · 잔여 2자리(예시)</span></div>
+      </div>
+    </div>
+    <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+  </section>
+
+  <section id="classes" class="section">
+    <div class="wrap">
+      <h2 class="reveal">수업 안내</h2>
+      <div class="classes">
+        <article class="cls reveal" style="--c:#ff6b6b"><h3>기구 필라테스</h3><p>리포머로 코어와 자세를 잡는 기본 수업</p><span>초급 · 중급</span></article>
+        <article class="cls reveal" style="--c:#4dabf7"><h3>매트 스트레칭</h3><p>오래 앉아 굳은 몸을 풀어 주는 회복 수업</p><span>누구나</span></article>
+        <article class="cls reveal" style="--c:#51cf66"><h3>바른 체형 클래스</h3><p>어깨·골반 균형을 위한 소그룹 교정 운동</p><span>초급</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="section dark">
+    <div class="wrap">
+      <h2 class="reveal">주간 시간표 <small>(예시)</small></h2>
+      <div class="table-wrap reveal" tabindex="0" role="region" aria-label="주간 시간표, 가로로 스크롤할 수 있습니다">
+        <table>
+          <thead><tr><th scope="col">시간</th><th scope="col">월</th><th scope="col">화</th><th scope="col">수</th><th scope="col">목</th><th scope="col">금</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">19:00</th><td>기구</td><td>매트</td><td>기구</td><td>체형</td><td>기구</td></tr>
+            <tr><th scope="row">20:00</th><td>체형</td><td>기구</td><td>매트</td><td>기구</td><td>매트</td></tr>
+            <tr><th scope="row">21:00</th><td>매트</td><td>체형</td><td>기구</td><td>매트</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="trial" class="section">
+    <div class="wrap trial">
+      <div class="reveal">
+        <h2>체험 수업 신청</h2>
+        <p class="sub">원하는 수업과 시간대를 고르면 예약 흐름을 보여 주는 데모 폼입니다. 입력값은 전송되지 않습니다.</p>
+      </div>
+      <form class="form reveal" data-demo-form novalidate>
+        <fieldset>
+          <legend>수업 선택</legend>
+          <label class="chip"><input type="radio" name="cls" checked> 기구 필라테스</label>
+          <label class="chip"><input type="radio" name="cls"> 매트 스트레칭</label>
+          <label class="chip"><input type="radio" name="cls"> 바른 체형</label>
+        </fieldset>
+        <label>희망 요일 <select><option>월</option><option>화</option><option>수</option><option>목</option><option>금</option></select></label>
+        <label>이름 <input autocomplete="off" placeholder="예: 홍길동(샘플)"></label>
+        <button class="btn" type="submit">신청하기(데모)</button>
+        <p class="form-msg" data-form-msg aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="demo-foot">
+  이 페이지는 예약 안내형 랜딩페이지 구성을 보여 주는 <strong>데모</strong>입니다. 스튜디오·수업·시간표는 모두 가상입니다.
+</footer>
+<script src="../assets/demo-common.js"></script>
+</body>
+</html>

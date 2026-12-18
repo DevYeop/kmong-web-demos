@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>반응형 웹 데모 모음</title>
+  <meta name="description" content="반응형 랜딩페이지와 소개 사이트 구성을 보여 주는 데모 모음입니다. 모든 상호와 내용은 가상입니다.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/demo-common.css">
+  <style>
+    body { background: #0f172a; color: #e2e8f0; }
+    .wrap { width: min(980px, 100% - 32px); margin: 0 auto; padding: 56px 0 24px; }
+    h1 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 8px; }
+    p.lead { color: #94a3b8; margin: 0 0 32px; }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    a.card { display: block; text-decoration: none; background: #1e293b; border-radius: 18px; padding: 22px; border: 1px solid #334155; height: 100%; }
+    a.card:hover { border-color: #ffd84d; }
+    .sw { height: 90px; border-radius: 12px; margin-bottom: 14px; }
+    h2 { font-size: 19px; margin: 0 0 6px; color: #fff; }
+    .card p { margin: 0; color: #94a3b8; font-size: 15px; }
+    @media (max-width: 760px) { ul { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="demo-ribbon" role="note"><strong>DEMO · 샘플</strong> 모든 페이지는 구성 예시이며 상호·내용은 가상입니다.</div>
+<main class="wrap">
+  <h1>반응형 웹 데모 모음</h1>
+  <p class="lead">PC·태블릿·모바일에서 같은 내용을 보기 좋게 보여 주는 정적 웹페이지 예시 3종입니다.</p>
+  <ul>
+    <li><a class="card" href="cafe/"><div class="sw" style="background:linear-gradient(135deg,#e9c9a3,#6b3e26)"></div><h2>가상 카페 원페이지</h2><p>메뉴·공간·영업 안내를 한 페이지에 담은 랜딩</p></a></li>
+    <li><a class="card" href="consulting/"><div class="sw" style="background:linear-gradient(135deg,#1d4ed8,#0ea5a4)"></div><h2>교육·컨설팅 소개 사이트</h2><p>프로그램·진행 방식·FAQ·상담 폼(데모)</p></a></li>
+    <li><a class="card" href="studio/"><div class="sw" style="background:linear-gradient(135deg,#ffb48a,#e8590c)"></div><h2>운동 스튜디오 예약 안내</h2><p>수업 소개·시간표·체험 신청 폼(데모)</p></a></li>
+  </ul>
+</main>
+<footer class="demo-foot">HTML · CSS · JavaScript로 만든 정적 데모입니다. 외부 이미지와 웹폰트를 쓰지 않았습니다.</footer>
+</body>
+</html>
